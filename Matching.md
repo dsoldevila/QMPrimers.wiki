@@ -1,9 +1,12 @@
 # HOWTO
 ## Howto: Graphical Interface Mode
-To execute the program in GUI mode just type on a terminal, where X depends on your python version:
+To execute the program in GUI mode just type on a terminal:
 ```bash
 python3.X QMPrimers
+#where X depends on your python version
 ```
+
+
 Here we have a screenshot of the matching tab:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_compute.png)
 
