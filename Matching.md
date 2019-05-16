@@ -13,4 +13,4 @@ This csv table contains all the matches that has found during the matching. The 
 * **mism<F/N>T_loc**: Location of the missmatches on the Forward/Reverse primer. **On the forward goes right to left. On both starts at 1.**
 * **mism<F/N>T_type**: Nucleotides that produced each missmatch. 
 * **mism<F/N>T_base**: Base of the nucleotides that produced each missmatch. 
-* **mismNn**: Number of missmatches that occur on the n right nucleotides of the forward and the n left ones of the reverse.
+* **mismNn**: Number of missmatches that occur on the n right nucleotides of the forward and the n left ones of the reverse. Only displayed if "Nend miss." in Output Info is set.
