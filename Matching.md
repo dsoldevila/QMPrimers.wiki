@@ -53,8 +53,8 @@ For more info, see [Output data](#output-data) -> *_positive.csv
 ## Output Data
 ### *_positive.csv
 This csv table contains all the matches that has found during the matching. The information that is saved is:
-* **id**: A number that identifies unequivocally each match in the table.
-* **primerPair**: Primer Pair identifier. That's because it's possible to find multiple entries for the same genome and primer pair. 
+* **id**: A number that identifies unequivocally each match in the table. That's because it's possible to find multiple entries for the same genome and primer pair. 
+* **primerPair**: Primer Pair identifier. 
 * **fastaid**: Genome identifier.
 * **primerF**: Identifier of the forward primer.
 * **primerR**: Identifier of the reverse primer.
