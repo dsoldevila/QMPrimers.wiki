@@ -1,10 +1,45 @@
-# Matching
-
+# HOWTO
 ## Howto: Graphical Interface Mode
+To execute the program in GUI mode just type on a terminal, where X depends on your python version:
+```bash
+python3.X QMPrimers
+```
+Here we have a screenshot of the matching tab:
+![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_compute.png)
+
+  * The **output** entry is used to specify the path and name of the output file**s**. The program outputs a template csv file and a text file containing basic statistics. For more info, see [Output Data](#output-data)
+  * The **precomputed template** entry is used to load a previous output file in order to bypass the computing. It's possible to load a template created by another program, but, obviously, the same format must be followed. The program doesn't need all the output info to restore the template. When opened the Parameters section becomes hidden.
+  * **Hanging primers**: mf = forward maximum missmatches, mr = reverse max. miss. 
+    Primer pairs are allowed to match between [0-mf,len(genome)+mr] instead of just between the length of the genome
+  * **Check integrity** is used to check if the genome file is correctly formated. The primer pairs file is always checked due to the fact that is expected to be a small file.
+  * **Nend miss.** outputs the number of missmatches in the N end and first nucleotides of the F  and R primer respectively.
 
 ## Howto: Command Line Mode
+Type:
+```bash
+python3.X QMPrimers --help
+```
+:)
 
-## Understanding Output Data
+# DATA FORMAT
+
+## Genome File
+The genome file must follow the fasta format.
+
+## Primer Pairs File
+The primer pairs file must have the following header. The order does not matter: 
+```txt
+id;forwardPrimer;fPDNA;reversePrimer;rPDNA;ampliconMinLength;ampiconMaxLength
+```
+
+## Template File
+Raw header:
+```txt
+id,primerPair,fastaid,primerF,primerR,mismFT,mismRT,amplicon,F_pos,mismFT_loc,mismFT_type,mismFT_base,R_pos,mismRT_loc,mismRT_type,mismRT_base,mismFNn, mismRNn
+```
+For more info, see [Output data](#output-data) -> *_positive.csv
+
+## Output Data
 ### *_positive.csv
 This csv table contains all the matches that has found during the matching. The information that is saved is:
 * **id**: A number that identifies unequivocally each match in the table.
