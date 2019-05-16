@@ -10,7 +10,7 @@ python3.X QMPrimers
 Here we have a screenshot of the matching tab:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_compute.png)
   * The **Genome** entry is used to load the fasta file.
-  * The **Primer Pairs ** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-pairs-file).
+  * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-pairs-file).
   * The **Output** entry is used to specify the path and name of the output file**s**. The program outputs a template csv file and a text file containing basic statistics. For more info, see [Output Data](#output-data)
   * The **Precomputed Template** entry is used to load a previous output file in order to bypass the computing. It's possible to load a template created by another program, but, obviously, the [same format must be followed.](#template-file) The program doesn't need all the output info to restore the template. When opened the Parameters section becomes hidden.
   * **Hanging primers**: mf = forward maximum missmatches, mr = reverse max. miss. 
