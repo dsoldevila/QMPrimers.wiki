@@ -2,6 +2,10 @@ Last edited: 2019-07-01
 
 First of all I want to say that the program has been coded a little on the go and in its current version it is a bit messy, but I will try my best to explain how it works.
 
+## Program structure schematic
+![Program Structure](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/program_structure.jpg)
+
+## Explanation
 Currently the program is compound of the following scripts:
 * **common.py**: As the name says, contains code and some global variables used by multiple files.
 * **load_data.py**: Contains all functions related to load data.
@@ -38,14 +42,40 @@ The purpose of this file is to:
 * Restore an incomplete template
 
 ## matching.py
+Includes all the functions to compute the matching as well as other functions to store the results. 
+It also features a function to recalculate the template to only take into account the n-end. mismatches.
 
 ## matching_frontend.py
+### Global variables
+* **parameters**: A table containing parameters of the matching. Adding a new parameter will made it appear on the GUI and will made it also understandable to the command line parser.
+
+### GUI mode
+* **GUI_matching**: It generates the matching tab. It's possible that it handles more stuff than it should, I'm not an expert in GUI programming, I will appreciate any advice :)
+
+### Command line mode
+* **matching_cl**: In command line mode, it parses the matching parameters and controls the flow of the program.
 
 ## interface.py
+This file was made to make the front end a little cleaner and to separate the front end from the backend, to not have to modify both command line mode and gui mode when making changes on the back end. Now that the project is almost complete, maybe this file has no sense anymore. Especially if we take into account that the simulation backend bypasses this file.
+EDIT: Now handles the Queue to communicate the TKINTER GUI with the backend.
 
 ## simulation.py
+Contains the class Simulation, which compute the simulation and saves the files.
 
 ## simulation_frontend.py
+### Global variables
+* **parameters**: A table containing parameters of the matching. Adding a new parameter will made it appear on the GUI and will made it also understandable to the command line parser.
+
+### GUI mode
+* **GUI_simulate**: It generates the simulation tab.
+
+### Command line mode
+* **sim_cl**: In command line mode, it parses the simulation parameters and controls the flow of the program.
 
 ## QMPrimers
+Contains the main function. It parses the first parameter:
+* If there are none, it generates the main GUI and calls the matching and simulation GUIs
+* If it finds "--match" or "--sim" it calls the corresponding command line mode function.
+
+It also handles the logger and redirects stdout to the embedded terminal of the GUI.
 
