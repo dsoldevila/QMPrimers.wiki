@@ -1,5 +1,3 @@
-Last edited: 2019-07-01
-
 First of all I want to say that the program has been coded a little on the go and in its current version it is a bit messy, but I will try my best to explain how it works.
 
 ## Program structure schematic
