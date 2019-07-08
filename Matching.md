@@ -32,7 +32,7 @@ Now you should have this on your screen:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
   * The **Genome** entry is used to load the fasta file.
 
-  * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-file-format).
+  * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-pairs-file).
 
   * The **Output** entry is used to specify the path and name of the output file**s**. The program outputs 2 csv files (output_positive.csv and output_negative.csv) and a text file (output_stats.txt) containing basic statistics. For more info, see [Output Data](#output-data)
 
@@ -71,7 +71,7 @@ Now close the program.
 
 No, wait!. Okay, no problem, we can fix this, keep calm!. Open again the program, but this time forget the genome and primer file and load the output_positive.csv file (the output file containing the template with the matching results) with the last entry, the one that has "\<No template>" written into. Now the GUI should have changed slightly.
 
-Click "load template" and the file should be loaded. We have loaded the matching result we got before closing the program. Now that we recovered the data, we can proceed with saving a custom template. To do that, we use the output info check boxes to choose which info you want. You can also select the Nend mismatches if you want to. After configuring the output info, modify the output directory entry in order to not overwrite the previous template and click "set" (you can also use enter). Finally click "save".
+Click "load template" and the file should be loaded. We have loaded the matching result we got before closing the program. Now that we recovered the data, we can proceed with saving a custom template. To do that, we use the output info check boxes to choose which info do you want. You can also select the Nend mismatches if you want to. After configuring the output info, modify the output directory entry and click "set" (you can also use enter). Finally click "save". Remember to change the output directory if you want to keep the previous template.
 
 There is another feature of the matching tab. You can also restore a template if you have also the original genome and primer files., although it does not work yet with Nend templates. For example, imagine that you have a template with the primer positions on the genome and you want to get the mismatches positions, types and bases. You can do it, just load the three files into the program and click "load template". The program should be able to restore the template as long as you can manually do it too, that is to say, it can not restore a template which has neither the reverse primer position nor the amplicon, thus impossible to recover the reverse primer position.
 
