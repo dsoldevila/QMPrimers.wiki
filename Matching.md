@@ -32,7 +32,7 @@ Now you should have this on your screen:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
   * The **Genome** entry is used to load the fasta file.
 
-  * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-pairs-file).
+  * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primers-file-format).
 
   * The **Output** entry is used to specify the path and name of the output file**s**. The program outputs 2 csv files (output_positive.csv and output_negative.csv) and a text file (output_stats.txt) containing basic statistics. For more info, see [Output Data](#output-data)
 
