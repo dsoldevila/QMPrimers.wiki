@@ -15,12 +15,12 @@ Go to the [next section](#howto-fast-guide) for a quick review of the program op
 
 If using the python script, type in a terminal:
 ```bash
-python3.X QMPrimers --help
+python3.X QMPrimers --match
 ```
 
 If using the execuptable, type in a terminal:
 ```bash
-./QMPrimers --help
+./QMPrimers --match
 ```
 Go to the next section for a quick review of the program options. Do not worry, there is another section with a guided example too. Both are for GUI mode, but the options are the same, so they are perfectly valid for command line users. To display the help page of the matching, type:
 ```bash
