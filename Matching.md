@@ -49,6 +49,8 @@ Now you should have this on your screen:
 
   * **Nend miss.** If this option is greater than 0, only the last and first N mismatches of the forward and reverse primer respectively will be taken into account. This option is only taken into account when saving, that is to say, the program takes into account all mismatches to generate an origin template and then, if  Nend is greater than 0, generates another template from the origin template taking into account this parameter.
 
+  * **verbose**: If enabled the program will output warning messages such as a primer has been skipped because it's longer than the genome sequence, for example. An additional log file in the program root directory is also generated. This log file always prints the warnings. Activating the verbose options makes the program to log also messages with the info flag. 
+
 ## HOWTO Guided example
 Now you should have this on your screen:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
