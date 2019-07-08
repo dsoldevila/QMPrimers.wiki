@@ -1,6 +1,6 @@
 # HOWTO
 
-## Howto: Open the program
+## HOWTO Open the program
 
 **To execute the program in GUI mode just double click on it.**
 
@@ -9,7 +9,7 @@ If you are using the python script, type on a terminal:
 python3.X QMPrimers
 #where X depends on your python version
 ```
-Go to the next section for a quick review of the program options. Do not worry, there is another section with a guided example too.
+Go to the [next section](#howto-fast-guide) for a quick review of the program options. Do not worry, there is another section with a guided example too.
 
 **To execute the program in command line mode:**
 
@@ -27,7 +27,7 @@ Go to the next section for a quick review of the program options. Do not worry, 
 QMPrimers --match --help
 ```
 
-## Howto: Fast Guide (Graphical Interface Mode)
+## HOWTO Fast Guide
 Now you should have this on your screen:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
   * The **Genome** entry is used to load the fasta file.
@@ -43,23 +43,32 @@ Now you should have this on your screen:
 
   * **Check uppercase** is used to transform genome sequences that are in lower case into upper case. When performing  the matching the genomes in lower case will be ignored.
 
-  * **Check integrity** is used to check if the genome file is correctly formatted. The primer pairs file is always checked due to the fact that is expected to be a small file. Check integrity will get triggered if a genome sequence is in lower case, that's why the checking uppercase feature is performed before this one.
+  * **Check integrity** is used to check if the genome file is correctly formatted. The primer pairs file is always checked due to the fact that is expected to be a small file. Check integrity will get triggered if a genome sequence is in lower case, that's why the checking uppercase feature is performed before this one. If this option is disabled but there are bad genomes, the program will still work, but there will be warnings saying that the genome is being skipped.
 
   * **The Output info** checklist is used to select which information the user wants to output to the output_positive.csv file. This option is only taken into account when saving, all data is generated no matter the output info the user wants.
 
   * **Nend miss.** If this option is greater than 0, only the last and first N mismatches of the forward and reverse primer respectively will be taken into account. This option is only taken into account when saving, that is to say, the program takes into account all mismatches to generate an origin template and then, if  Nend is greater than 0, generates another template from the origin template taking into account this parameter.
 
-## Howto: Guided example(Graphical Interface Mode)
+## HOWTO Guided example
 Now you should have this on your screen:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
 
+So, do you want to perform some matching don't you? You are in the right place. To perform a matching we need a file containing genome sequences, that is the **genome file**. We need also a file containing the primer pairs, we can call it **primer file**, not very original, but will do. These files must follow a particular format: The genome file needs to be formatted as a fasta file and the primers file as a csv file, with this [particular format](#primer-file-format). Let me show you an example of the [genome file](https://github.com/dsoldevila/QMPrimers/blob/master/Data/sbog_test.fasta) and the [primer file](https://github.com/dsoldevila/QMPrimers/blob/master/Data/PP.csv).
+
+You can download this files to test them on your computer if you want. Now that we have the files we should do some matching with them. To load the genome file just click open on the first entry, the one that has "<No Genome>" written. You can also write directly the path if you want. To load the primer file do the same but with the second entry, the one that has "<No Primer Pairs>" written into.
+
+Now let's see what we have on the very right, the so called "Parameters". Here we can configure the maximum number of mismatches allowed on the forward and reverse primers. As for the other parameters, go to the [previous section](#howto-fast-guide) to recall what they are used for.
+
+Once the genome and primer files are loaded (in fact they are not yet) and the paramaters are set, we can now click on "Compute". Wait!, almost I forgot, if you want the program to display the warnings to you, you should activate the verbose option at the very bottom. Now you can proceed, happy matching!
+
+The program will start to display info as the matching is being processed. 
 
 # DATA FORMAT
 
-## Genome File
+## Genome file format
 The genome file must follow the fasta format.
 
-## Primer Pairs File
+## Primer file format
 The primer pairs file must have the following header. The order does not matter: 
 ```txt
 id;forwardPrimer;fPDNA;reversePrimer;rPDNA;ampliconMinLength;ampiconMaxLength
