@@ -44,7 +44,7 @@ The template header can be obtained with the matching tab of this program or wit
 ```txt
 id,primerPair,fastaid,mismFT,mismRT
 ```
-For more info, see [Output data](https://github.com/dsoldevila/QMPrimers/wiki/Matching/_edit/output-data) -> *_positive.csv
+For more info, see [Output data](https://github.com/dsoldevila/QMPrimers/wiki/Matching#_positivecsv)
 
 ##Output
 TODO
