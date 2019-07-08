@@ -55,13 +55,23 @@ Now you should have this on your screen:
 
 So, do you want to perform some matching don't you? You are in the right place. To perform a matching we need a file containing genome sequences, that is the **genome file**. We need also a file containing the primer pairs, we can call it **primer file**, not very original, but will do. These files must follow a particular format: The genome file needs to be formatted as a fasta file and the primers file as a csv file, with this [particular format](#primer-file-format). Let me show you an example of the [genome file](https://github.com/dsoldevila/QMPrimers/blob/master/Data/sbog_test.fasta) and the [primer file](https://github.com/dsoldevila/QMPrimers/blob/master/Data/PP.csv).
 
-You can download this files to test them on your computer if you want. Now that we have the files we should do some matching with them. To load the genome file just click open on the first entry, the one that has "<No Genome>" written. You can also write directly the path if you want. To load the primer file do the same but with the second entry, the one that has "<No Primer Pairs>" written into.
+You can download this files to test them on your computer if you want. Now that we have the files we should do some matching with them. To load the genome file just click open on the first entry, the one that has "\<No Genome>" written. You can also write directly the path if you want. To load the primer file do the same but with the second entry, the one that has "\<No Primer Pairs>" written into.
 
 Now let's see what we have on the very right, the so called "Parameters". Here we can configure the maximum number of mismatches allowed on the forward and reverse primers. As for the other parameters, go to the [previous section](#howto-fast-guide) to recall what they are used for.
 
-Once the genome and primer files are loaded (in fact they are not yet) and the paramaters are set, we can now click on "Compute". Wait!, almost I forgot, if you want the program to display the warnings to you, you should activate the verbose option at the very bottom. Now you can proceed, happy matching!
+Once the genome and primer files are loaded (in fact they are not yet) and the parameters are set, we can now click on "Compute". Wait!, almost I forgot, if you want the program to display the warnings to you, you should activate the verbose option at the very bottom. Now you can proceed, happy matching!
 
-The program will start to display info as the matching is being processed. 
+The program will start to display info as the matching is being processed. Once it ends it will display a message saying so. If the files are big, this can take quite time, so it will be a tragedy to loose all the data gathered after 45 minutes because of an unexpected crash, that's why the program stores the file as it is being processed. Because of that, there is no need to click the "save" button, unless you want the output to be ordered by primer pairs, then you should click manually the "save button".
+
+
+Now close the program.
+
+
+No, wait!. Okay, no problem, we can fix this, keep calm!. Open again the program, but this time forget the genome and primer file and load the output_positive.csv file (the output file containing the template with the matching results) with the last entry, the one that has "\<No template>" written into. Now the GUI should have changed slightly.
+
+Click "load template" and the file should be loaded. We have loaded the matching result we got before closing the program. Now that we recovered the data, we can proceed with saving a custom template. To do that, we use the output info check boxes to choose which info do you want. You can also select the Nend mismatches if you want to. After configuring the output info, modify the output directory entry and click "set" (you can also use enter). Finally click "save". Remember to change the output directory if you want to keep the previous template.
+
+There is another feature of the matching tab. You can also restore a template if you have also the original genome and primer files., although it does not work yet with Nend templates. For example, imagine that you have a template with the primer positions on the genome and you want to get the mismatches positions, types and bases. You can do it, just load the three files into the program and click "load template". The program should be able to restore the template as long as you can manually do it too, that is to say, it can not restore a template which has neither the reverse primer position nor the amplicon, thus impossible to recover the reverse primer position.
 
 # DATA FORMAT
 
