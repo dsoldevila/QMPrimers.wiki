@@ -75,6 +75,7 @@ Click "load template" and the file should be loaded. We have loaded the matching
 
 There is another feature of the matching tab. You can also restore a template if you have also the original genome and primer files., although it does not work yet with Nend templates. For example, imagine that you have a template with the primer positions on the genome and you want to get the mismatches positions, types and bases. You can do it, just load the three files into the program and click "load template". The program should be able to restore the template as long as you can manually do it too, that is to say, it can not restore a template which has neither the reverse primer position nor the amplicon, thus impossible to recover the reverse primer position.
 
+
 # DATA FORMAT
 
 ## Genome file format
