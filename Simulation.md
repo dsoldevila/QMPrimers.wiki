@@ -40,8 +40,11 @@ When the program opens, click on the simulation tab. Now you should have this on
  * **verbose**: If enabled the program will output warning messages such as a primer has been skipped because it's longer than the genome sequence, for example. An additional log file in the program root directory is also generated. This log file always prints the warnings. Activating the verbose options makes the program to log also messages with the info flag. 
 
 ## Template File
-Raw header:
+The template header can be obtained with the matching tab of this program or with any other, but at least the following data must be included. 
 ```txt
-id,primerPair,fastaid,primerF,primerR,mismFT,mismRT,amplicon,F_pos,mismFT_loc,mismFT_type,mismFT_base,R_pos,mismRT_loc,mismRT_type,mismRT_base,mismFNn, mismRNn
+id,primerPair,fastaid,mismFT,mismRT
 ```
-For more info, see [Output data](https://github.com/dsoldevila/QMPrimers/wiki/Matching/_edit::output-data) -> *_positive.csv
+For more info, see [Output data](https://github.com/dsoldevila/QMPrimers/wiki/Matching/_edit/output-data) -> *_positive.csv
+
+##Output
+TODO
