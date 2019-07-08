@@ -1,13 +1,35 @@
 # HOWTO
-## Howto: Graphical Interface Mode
-To execute the program in GUI mode just type on a terminal:
+
+## Howto: Open the program
+
+**To execute the program in GUI mode just double click on it.**
+
+If you are using the python script, type on a terminal:
 ```bash
 python3.X QMPrimers
 #where X depends on your python version
 ```
+Go to the next section for a quick review of the program options. Do not worry, there is another section with a guided example too.
 
+**To execute the program in command line mode:**
+
+If using the python script, type in a terminal:
+```bash
+python3.X QMPrimers --help
+```
+
+If using the execuptable, type in a terminal:
+```bash
+./QMPrimers --help
+```
+Go to the next section for a quick review of the program options. Do not worry, there is another section with a guided example too. Both are for GUI mode, but the options are the same, so they are perfectly valid for command line users. To display the help page of the matching, type:
+```bash
+QMPrimers --match --help
+```
+
+## Howto: Fast Guide (Graphical Interface Mode)
 Now you should have this on your screen:
-![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_compute.png)
+![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
   * The **Genome** entry is used to load the fasta file.
 
   * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-pairs-file).
@@ -19,18 +41,18 @@ Now you should have this on your screen:
   * **Hanging primers**: mf = forward maximum missmatches, mr = reverse max. miss. 
     Primer pairs are allowed to match between [0-mf,len(genome)+mr] instead of just between the length of the genome
 
-  * **Check integrity** is used to check if the genome file is correctly formated. The primer pairs file is always checked due to the fact that is expected to be a small file.
+  * **Check uppercase** is used to transform genome sequences that are in lower case into upper case. When performing  the matching the genomes in lower case will be ignored.
 
-  * **The Output info** checklist is used to select which information the user wants to output to the output_positive.csv file.
+  * **Check integrity** is used to check if the genome file is correctly formatted. The primer pairs file is always checked due to the fact that is expected to be a small file. Check integrity will get triggered if a genome sequence is in lower case, that's why the checking uppercase feature is performed before this one.
 
-  * **Nend miss.** outputs the number of missmatches in the N end and first nucleotides of the F and R primer respectively.
+  * **The Output info** checklist is used to select which information the user wants to output to the output_positive.csv file. This option is only taken into account when saving, all data is generated no matter the output info the user wants.
 
-## Howto: Command Line Mode
-Type:
-```bash
-python3.X QMPrimers --help
-```
-:)
+  * **Nend miss.** If this option is greater than 0, only the last and first N mismatches of the forward and reverse primer respectively will be taken into account. This option is only taken into account when saving, that is to say, the program takes into account all mismatches to generate an origin template and then, if  Nend is greater than 0, generates another template from the origin template taking into account this parameter.
+
+## Howto: Guided example(Graphical Interface Mode)
+Now you should have this on your screen:
+![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
+
 
 # DATA FORMAT
 
