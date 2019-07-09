@@ -37,7 +37,7 @@ The matching main function **compute_gen_matching()** gets the primer and genome
 
 This **compute_primer_pair_best_alignment()** function first checks that the primer pair can fit in the genome sequence, then it gets all the position where the forward primer matches with the genome by using the **_compute_primer_matching()** function. After this, it calls again the **_compute_primer_matching()** function, to get where the reverse primer matches, but this time the search is restricted by the matches found for the forward primer. Finally, it founds the best (or **the bests**) alignment, that is to say, the pair of forward and reverse matches than has the better score and updates the template. If there are none, it updates the negative table (discarded).
 
-The **_compute_primer_matching()** function generates a matrix similar to the **SCORE_TABLE** found at **common.py**, but with the genome sequence and a primer, see the [**Smith-Waterman algorithm**](https://en.wikipedia.org/wiki/Smith%E2%80%93Waterman_algorithm). Then it reduces the matrix to get the score of each position and generates a set of tuples containing for each valid score, the starting and ending points of the primer within the genome.
+The **_compute_primer_matching()** function generates a matrix similar to the **SCORE_TABLE** found at **common.py**, but with the genome sequence and a primer, see the [**Smith-Waterman algorithm**](https://en.wikipedia.org/wiki/Smith%E2%80%93Waterman_algorithm). Then it reduces the matrix to get the score of each position and generates a set of tuples containing for each valid score, the starting and ending points of the primer on the genome.
 
 ### Simulation:
 
