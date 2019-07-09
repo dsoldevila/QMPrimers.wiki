@@ -1,5 +1,7 @@
 First of all I want to say that the program has been coded a little on the go and in its current version it is a bit messy, but I will try my best to explain how it works.
 
+Secondly, if you have not read the Matching and Simulation wikis, you should, as the most important parameters are explained there.
+
 ## Program structure schematic
 ![Program Structure](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/program_structure.jpg)
 
