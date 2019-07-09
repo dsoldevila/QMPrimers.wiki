@@ -116,6 +116,7 @@ This csv table contains all the matches that has found during the matching. The 
 **To explain the nomenclature** a little bit: **mism<F/R><Nn/T>_base** means that in the template can be found:
 * **mismFT_base** and **mismRT_base** for the forward and reverse primer respectively, when saving a "normal template"
 * **mismFN6_base** and **mismFN6_base** in the event of saving a template with Nend = 6.
+
 Here we can see an example followed by a descriptive image of the explained above:
 ![Output Example](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/example_output.png)
 ![Result Explained](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/results_explained.jpg)
