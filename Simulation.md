@@ -53,4 +53,11 @@ For more info, see [Output data](https://github.com/dsoldevila/QMPrimers/wiki/Ma
 
 ## Output
 
-The program generates two output files, a .csv and a .txt file. The former contains the correlation interval of every primer for every step, we can call it raw data. The later contains a summary of this data.
+The program generates two output files, a .csv and a .txt file called simout.csv and simout.txt by default. The former contains the correlation interval of every primer for every step, we can call it raw data. The later contains a summary of this data.
+
+### simout.csv
+Each row is a simulation step and each column a primer pair. The last row is the total number of different samples that can be generated for each primer. By different samples it is meant the different number of unique combinations of species possible.
+
+###simout.txt
+
+A part from **max_total** and **min_total** which contain the absolute max and minimum, the other values are within the confidence interval.
