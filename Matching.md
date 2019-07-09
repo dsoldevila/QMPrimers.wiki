@@ -106,14 +106,16 @@ This csv table contains all the matches that has found during the matching. The 
 * **fastaid**: Genome identifier.
 * **primerF**: Identifier of the forward primer.
 * **primerR**: Identifier of the reverse primer.
-* **mism<F/N>T**: Number of missmatches on the Forward/Reverse primer.
+* **mism<F/R><Nn/T>**: Number of mismatches on the Forward/Reverse primer.
 * **amplicon**: Distance between the forward and the reverse primer.
 * **<F/N>_pos**: Position of the Forward/Reverse primer on the genome.
-* **mism<F/N>T_loc**: Location of the missmatches on the Forward/Reverse primer. **On the forward goes right to left. On both starts at 1.**
-* **mism<F/N>T_type**: Nucleotides that produced each missmatch. 
-* **mism<F/N>T_base**: Base of the nucleotides that produced each missmatch. 
-* **mismNn**: Number of missmatches that occur on the n right nucleotides of the forward and the n left ones of the reverse. Only displayed if "Nend miss." in Output Info is set.
+* **mism<F/R><Nn/T>_loc**: Location of the mismatches on the Forward/Reverse primer. **On the forward goes right to left. On both starts at 1.**
+* **mism<F/R><Nn/T>_type**: Nucleotides that produced each mismatch. 
+* **mism<F/R><Nn/T>_base**: Base of the nucleotides that produced each mismatch. 
 
+**To explain the nomenclature** a little bit: **mism<F/R><Nn/T>_base** means that in the template can be found:
+* **mismFT_base** and **mismRT_base** for the forward and reverse primer respectively, when saving a "normal template"
+* **mismFN6_base** and **mismFN6_base** in the event of saving a template with Nend = 6.
 Here we can see an example followed by a descriptive image of the explained above:
 ![Output Example](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/example_output.png)
 ![Result Explained](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/results_explained.jpg)
