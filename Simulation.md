@@ -51,5 +51,6 @@ id,primerPair,fastaid,mismFT,mismRT
 ```
 For more info, see [Output data](https://github.com/dsoldevila/QMPrimers/wiki/Matching#_positivecsv)
 
-##Output
-TODO
+## Output
+
+The program generates two output files, a .csv and a .txt file. The former contains the correlation interval of every primer for every step, we can call it raw data. The later contains a summary of this data.
