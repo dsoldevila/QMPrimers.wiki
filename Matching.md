@@ -1,3 +1,7 @@
+#What does?
+
+Given a genome file and a primer pairs file, it matches every genome sequence with every primer pair and generates a template containing the best matches found as well as additional information. A part from the template, it also generates a table containing the genomes sequences and primer pairs that didn't match and another file containing statistics. If the output directory was "output", the program would generate respectively output_positive.csv, output_negative.csv and output_stats.txt.
+
 # HOWTO
 
 ## HOWTO Open the program
@@ -34,7 +38,7 @@ Now you should have this on your screen:
 
   * The **Primer Pairs** entry is used to load the primer pairs file, with the format specified on [primer pairs file format](#primer-pairs-file).
 
-  * The **Output** entry is used to specify the path and name of the output file**s**. The program outputs 2 csv files (output_positive.csv and output_negative.csv) and a text file (output_stats.txt) containing basic statistics. For more info, see [Output Data](#output-data)
+  * The **Output** entry is used to specify the path and name of the output file**s**. The program outputs 2 csv files: the template (output_positive.csv) and the negative matches (output_negative.csv) and a text file (output_stats.txt) containing basic statistics. For more info, see [Output Data](#output-data)
 
   * The **Precomputed Template** entry is used to load a previous output file in order to bypass the computing. It's possible to load a template created by another program, but, obviously, the [same format must be followed.](#template-file) The program doesn't need all the output info to restore the template. When opened the Parameters section becomes hidden.
 
