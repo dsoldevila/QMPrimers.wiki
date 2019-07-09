@@ -58,6 +58,6 @@ The program generates two output files, a .csv and a .txt file called simout.csv
 ### simout.csv
 Each row is a simulation step and each column a primer pair. The last row is the total number of different samples that can be generated for each primer. By different samples it is meant the different number of unique combinations of species possible.
 
-###simout.txt
+### simout.txt
 
 A part from **max_total** and **min_total** which contain the absolute max and minimum, the other values are within the confidence interval.
