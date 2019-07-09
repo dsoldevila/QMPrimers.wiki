@@ -37,7 +37,7 @@ When the program opens, click on the simulation tab. Now you should have this on
  * The **k** parameter is used to calculate the geometric proportion of each species. The greater the more unbalanced the proportions will be. Ranges from 0 to 1.
  * The **N** parameter sets the number of steps of the simulation.
  * The **Confidence Interval** is used when calculating the statistics.
- * **verbose**: If enabled the program will output warning messages such as a primer has been skipped because it's longer than the genome sequence, for example. An additional log file in the program root directory is also generated. This log file always prints the warnings. Activating the verbose options makes the program to log also messages with the info flag. 
+ * **verbose**: If enabled the program will output warning messages such as a primer has been skipped because it has too few occurrences in the template, for example. An additional log file in the program root directory is also generated. This log file always prints the warnings. Activating the verbose options makes the program to log also messages with the info flag. 
 
 ## Template File
 The template header can be obtained with the matching tab of this program or with any other, but at least the following data must be included. 
