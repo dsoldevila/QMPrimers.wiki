@@ -29,49 +29,14 @@ When the genome sequence and primer files are loaded and the "Compute" button is
 
 To load and/or restore a template and to save the files the same pattern is repeated: the GUI calls a function from **interface.py** that calls the respective functions from other scripts. But that's with matching block, with the simulation block, which is way simpler. The simulation is implemented as a class (located in **simulation.py**), on the contrary, the matching is implemented as a set of functions. To handle the simulation the GUI creates an instance of the Simulation class and then runs the main function on a thread, bypassing the **interface.py** script.
 
-Getting a bit deeper on the backend, the general workflow of the **matching** is like this:
+Getting a bit deeper on the backend, let's see the general workflow of the:
+### Matching:
 The matching main function **compute_gen_matching()** gets the primer and genome files from the parameters and transforms the data into **numpy** arrays to make it compatible with the **pandas** library (that's a patch, as at the beginning it was not needed). It creates two pandas tables **DataFrames** to store the positive and negative results. Then for every genome sequence for every primer pair calls the **compute_primer_pair_best_alignment()** function, which updates the positive table with the best alignment found, or updates the negative table if there hasn't been any.
 
 This **compute_primer_pair_best_alignment()** function first checks that the primer pair can fit in the genome sequence, then it gets all the position where the forward primer matches with the genome by using the **_compute_primer_matching()** function. After this, it calls again the **_compute_primer_matching()** function, to get where the reverse primer matches, but this time the search is restricted by the matches found for the forward primer. Finally, it founds the best (or **the bests**) alignment, that is to say, the pair of forward and reverse matches than has the better score and updates the template. If there are none, it updates the negative table (discarded).
 
-The **_compute_primer_matching()** function
+The **_compute_primer_matching()** function generates a matrix similar to the **SCORE_TABLE** found at **common.py**, but with the genome sequence and a primer, see the (**Smith-Waterman algorithm**[https://en.wikipedia.org/wiki/Smith%E2%80%93Waterman_algorithm]. Then it reduces the matrix to get the score of each position and generates a set of tuples containing for each valid score, the starting and ending points of the primer within the genome.
 
+### Simulation:
 
-
-
-# TODO or delete
-Let's see the scripts in more detail:
-
-## common.py
-### Global variables:
-* DNA aplhabet (IUPAC Ambiguous DNA)
-* The header of the template (a pandas table containing the results computed by matching.py)
-* A score table that tells the algorithm whether 2 nucleotides match or don't.
-
-### Classes:
-* **PrimerPair**: Basically a struct containing the data of a particular primer pair.
-* **Alignment**: Originally it's the results of the matching were stored in a chained list of alignments. Now the data is stored in a pandas Dataframe (a table) and what alignment does is to generate the "cooked" data from the raw data given by the matching. Specifically, from the position of the matching and the number of mismatches, it generates the mismatches location, type and base as well as some statistics
-
-### functions
-There are some functions related to the logger, to initialize  and to close it, as well as to select the verbosity level.
-
-
-## load_data.py
-The purpose of this file is to:
-* Load the primer pairs file
-* Load the genome file
-* Check that the primer sequences are valid
-* Remove invalid genome sequences
-* Load a previously computed template
-* Restore an incomplete template
-
-## matching.py
-Includes all the functions to compute the matching as well as other functions to store the results. 
-It also features a function to recalculate the template to only take into account the n-end. mismatches.
-
-
-## interface.py
-This file was made to make the front end a little cleaner and to separate the front end from the backend, to not have to modify both command line mode and gui mode when making changes on the back end. Now that the project is almost complete, maybe this file has no sense anymore. Especially if we take into account that the simulation backend bypasses this file.
-
-## simulation.py
-Contains the class Simulation, which compute the simulation and saves the files.
+This section is not done yet, but the simulation block is more understandable.
