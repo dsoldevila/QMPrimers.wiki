@@ -14,6 +14,15 @@ Currently the program is compound of the following scripts:
 * **simulation_frontend.py**: Handles the GUI and cl of the simulation.
 * **QMPrimers.py**: Contains the main function. Handles the main GUI than wraps the GUIs from matching_frontend.py and simulation_frontend.py.
 
+Let's explain the flow of the program:
+When QMPrimers.py is executed it checks the parameters passed to it.
+* If there are none, creates an instance of the main GUI.
+The main GUI then embeds an instance of the matching and simulate GUIs (located in matching_frontend.py and simulation_frontend.py) in form of tabs and, below them, a terminal. Finally it redirects the stdout to this embedded terminal and initializes the logging module. The GUIs are partially automated, they use the info
+
+* If there are, initialized the logging module and then calls matching_cl() or sim_cl() (located in matching_frontend.py and simulation_frontend.py) depending on the parameters passed.
+
+
+# TODO or delete
 Let's see the scripts in more detail:
 
 ## common.py
