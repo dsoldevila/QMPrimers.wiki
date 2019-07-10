@@ -29,7 +29,7 @@ The main GUI then embeds an instance of the **matching and simulate GUIs** (loca
 Now you have a general idea of the **frontend**, let's talk about the **backend**.
 When the genome sequence and primer files are loaded and the "Compute" button is pressed, the GUI creates a **new thread** and calls the compute function from **interface.py**. At the same time, this function calls the functions to load both files respectively from **load_data.py** and then call the main matching function from **matching.py**
 
-To load and/or restore a template and to save the files the same pattern is repeated: the GUI calls a function from **interface.py** that calls the respective functions from other scripts. But that's with matching block, with the simulation block, which is way simpler. The simulation is implemented as a class (located in **simulation.py**), on the contrary, the matching is implemented as a set of functions. To handle the simulation the GUI creates an instance of the Simulation class and then runs the main function on a thread, bypassing the **interface.py** script.
+To load and/or restore a template and to save the files the same pattern is repeated: the GUI calls a function from **interface.py** that calls the respective functions from other scripts. But that's with matching block, with the simulation block, it is way simpler. The simulation is implemented as a class (located in **simulation.py**), on the contrary, the matching is implemented as a set of functions. To handle the simulation the GUI creates an instance of the Simulation class and then runs the main function on a thread, bypassing the **interface.py** script.
 
 Getting a bit deeper on the backend, let's see the general workflow of the:
 ### Matching:
