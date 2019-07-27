@@ -90,6 +90,7 @@ The primer pairs file must have the following header. The order does not matter:
 ```txt
 id;forwardPrimer;fPDNA;reversePrimer;rPDNA;ampliconMinLength;ampiconMaxLength
 ```
+Forward primer chain must be formatted as **TODO** and reverse's as **TODO**
 
 ## Template File
 Raw header:
@@ -120,6 +121,9 @@ This csv table contains all the matches that has found during the matching. The 
 Here we can see an example followed by a descriptive image of the explained above:
 ![Output Example](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/example_output.png)
 ![Result Explained](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/results_explained.jpg)
+
+**\*** The forward primer is formatted as the complement of the chain, that's why G-C is a mismatch, because actually it is a G-G, as the mismatch output info says.
+The reverse primer is formatted in its actual form, but during the execution of the program is transformed into its reverse complement, as it is shown in the figure. The format of the primers should be specified in the [primer file format](#primer-file-format) section.
 
 
 ### *_negative.csv
