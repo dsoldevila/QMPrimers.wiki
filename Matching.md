@@ -112,7 +112,7 @@ This csv table contains all the matches that has found during the matching. The 
 * **<F/N>_pos**: Position of the Forward/Reverse primer on the genome.
 * **mism<F/R><Nn/T>_loc**: Location of the mismatches on the Forward/Reverse primer. **On the forward goes right to left. On both starts at 1.**
 * **mism<F/R><Nn/T>_type**: Nucleotides that produced each mismatch. 
-* **mism<F/R><Nn/T>_base**: Base of the nucleotides that produced each mismatch. 
+* **mism<F/R><Nn/T>_base**: Base of the nucleotides that produced each mismatch. This can be Purine-Purine, Purine-Pyrimidine, Pyrimidine-Purine, Pyrimidine-Pyrimidine or Indeterminate, following [this criteria](#base-type-criteria):
 
 **To explain the nomenclature** a little bit: **mism<F/R><Nn/T>_base** means that in the template can be found:
 * **mismFT_base** and **mismRT_base** for the forward and reverse primer respectively, when saving a "normal template"
@@ -125,9 +125,29 @@ Here we can see an example followed by a descriptive image of the explained abov
 **\*** The forward primer is formatted as the complement of the chain, that's why G-C is a mismatch, because actually it is a G-G, as the mismatch output info says.
 The reverse primer is formatted in its actual form, but during the execution of the program is transformed into its reverse complement, as it is shown in the figure. The format of the primers should be specified in the [primer file format](#primer-file-format) section.
 
+### Base type criteria
+| IUPAC nucleotide code | Base type     |
+| --------------------- | ------------- |
+| A                     | Purine        |
+| C                     | Pyrimidine    |
+| G                     | Purine        |
+| T                     | Pyrimidine    |
+| R                     | Purine        |
+| Y                     | Pyrimidine    |
+| S                     | Indeterminate |
+| W                     | Indeterminate |
+| K                     | Indeterminate |
+| M                     | Indeterminate |
+| B                     | Indeterminate |
+| D                     | Indeterminate |
+| H                     | Indeterminate |
+| V                     | Indeterminate |
+| N                     | Indeterminate |
 
 ### *_negative.csv
 This csv table contains pairs of primer pairs and genomes that have not produced a single match.
 
 ### *_stats.txt
 This simple text file contains a summary of the matching
+
+
