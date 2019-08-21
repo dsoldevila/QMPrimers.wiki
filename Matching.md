@@ -137,8 +137,9 @@ Here we can see an example followed by a descriptive image of the explained abov
 ![Output Example](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/example_output.png)
 ![Result Explained](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/results_explained.jpg)
 
-**\*** The forward primer is formatted as the complement of the chain, that's why G-C is a mismatch, because actually it is a G-G, as the mismatch output info says.
-The reverse primer is formatted in its actual form, but during the execution of the program is transformed into its reverse complement, as it is shown in the figure. The format of the primers should be specified in the [primer file format](#primer-file-format) section.
+**\*** The matching is performed on the 5'-3' template, that's why, for example, A-T is a mismatch, because actually it is a A-A (**TODO**, actually I think its T-T and the result is wrong!), as the mismatch output info says.
+
+The reverse primer is transformed into its reverse complement during the execution of the program, as it is shown in the figure. The format of the primers should be specified in the [primer file format](#primer-file-format) section.
 
 ### Base type criteria
 | IUPAC nucleotide code | Base type     |
