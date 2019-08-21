@@ -70,7 +70,7 @@ Now let's see what we have on the very right, the so called "Parameters". Here w
 
 Once the genome and primer files are loaded (in fact they are not yet) and the parameters are set, we can now click on "Compute". Wait!, almost I forgot, if you want the program to display the warnings to you, you should activate the verbose option at the very bottom. Now you can proceed, happy matching!
 
-The program will start to display info as the matching is being processed. Once it ends it will display a message saying so. If the files are big, this can take quite time, so it will be a tragedy to loose all the data gathered after 45 minutes because of an unexpected crash, that's why the program stores the file as it is being processed. Because of that, there is no need to click the "save" button, unless you want the output to be ordered by primer pairs, then you should click manually the "save button".
+The program will start to display info as the matching is being processed. Once it ends it will display a message saying so. If the files are big, this can take quite time, so it will be a tragedy to loose all the data gathered after 45 minutes because of an unexpected crash, that's why the program stores the file as it is being processed. Because of that, there is no need to click the "save" button, unless you want the output to be ordered by primer pairs, then you should click manually the "save button". Furthermore, if the results is manually saved, the parameters used and the time of that save is written too.
 
 
 Now close the program.
