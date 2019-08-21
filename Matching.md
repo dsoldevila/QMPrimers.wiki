@@ -93,7 +93,19 @@ The primer pairs file must have the following header. The order does not matter:
 ```txt
 id;forwardPrimer;fPDNA;reversePrimer;rPDNA;ampliconMinLength;ampiconMaxLength
 ```
-Forward primer chain must be formatted as **TODO** and reverse's as **TODO**
+
+Forward  and reverse primer chains must be formatted as 5' to 3'. Example:
+```
+5' ATCGGCGATATCGATCCCG 3'
+               3' GGGC 5' Reverse
+5' ATCG 3'                Forward
+3' TAGCCGCTATAGCTAGGGC 5'
+```
+In the primer pairs file, they would be written as:
+```
+F ATCG
+R CGGG
+```
 
 ## Template File
 Raw header:
