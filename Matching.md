@@ -10,8 +10,8 @@ Given a genome file and a primer pairs file, it matches every genome sequence wi
 
 If you are using the python script, type on a terminal:
 ```bash
-python3.X QMPrimers
-#where X depends on your python version
+python QMPrimers.py
+#or python3 or python3.x, where X depends on your python version
 ```
 Go to the [next section](#howto-fast-guide) for a quick review of the program options. Do not worry, there is another section with a guided example too.
 
@@ -19,10 +19,10 @@ Go to the [next section](#howto-fast-guide) for a quick review of the program op
 
 If using the python script, type in a terminal:
 ```bash
-python3.X QMPrimers --match
+python QMPrimers.py --match
 ```
 
-If using the execuptable, type in a terminal:
+If using the executable, type in a terminal:
 ```bash
 ./QMPrimers --match
 ```
@@ -53,13 +53,16 @@ Now you should have this on your screen:
 
   * **Nend miss.** If this option is greater than 0, only the last and first N mismatches of the forward and reverse primer respectively will be taken into account. This option is only taken into account when saving, that is to say, the program takes into account all mismatches to generate an origin template and then, if  Nend is greater than 0, generates another template from the origin template taking into account this parameter.
 
+  * **debug**: Only works for single matches, that is to say, when matching a single primer pair with a single genome sequence. If enabled, the program also generates the visual representation of the alignment on a txt file.
+
   * **verbose**: If enabled the program will output warning messages such as a primer has been skipped because it's longer than the genome sequence, for example. An additional log file in the program root directory is also generated. This log file always prints the warnings. Activating the verbose options makes the program to log also messages with the info flag. 
+
 
 ## HOWTO Guided example
 Now you should have this on your screen:
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_match.png)
 
-So, do you want to perform some matching don't you? You are in the right place. To perform a matching we need a file containing genome sequences, that is the **genome file**. We need also a file containing the primer pairs, we can call it **primer file**, not very original, but will do. These files must follow a particular format: The genome file needs to be formatted as a fasta file and the primers file as a csv file, with this [particular format](#primer-file-format). Let me show you an example of the [genome file](https://github.com/dsoldevila/QMPrimers/blob/master/Data/sbog_test.fasta) and the [primer file](https://github.com/dsoldevila/QMPrimers/blob/master/Data/PP.csv).
+So, do you want to perform some matching don't you? You are in the right place. To perform a matching we need a file containing genome sequences, that is the **genome file**. We need also a file containing the primer pairs, we can call it **primer file**, not very original, but will do. These files must follow a particular format: The genome file needs to be formatted as a fasta file and the primers file as a csv file, with this [particular format](#primer-file-format). Let me show you an example of the [genome file](../blob/master/test_input/insects/sbog_test.fasta) and the [primer file](../blob/master/test_input/insects/PP.csv).
 
 You can download this files to test them on your computer if you want. Now that we have the files we should do some matching with them. To load the genome file just click open on the first entry, the one that has "\<No Genome>" written. You can also write directly the path if you want. To load the primer file do the same but with the second entry, the one that has "\<No Primer Pairs>" written into.
 
