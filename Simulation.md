@@ -21,8 +21,8 @@ The results are summarized in two files. (1) raw results containing a table with
 
 If you are using the python script, type on a terminal:
 ```bash
-python3.X QMPrimers
-#where X depends on your python version
+python QMPrimers.py
+#or python3 or python3.x, where X depends on your python version
 ```
 Go to the [next section](#howto-fast-guide) for a quick review of the program options.
 
@@ -30,7 +30,7 @@ Go to the [next section](#howto-fast-guide) for a quick review of the program op
 
 If using the python script, type in a terminal:
 ```bash
-python3.X QMPrimers --sim
+python QMPrimers.py --sim
 ```
 
 If using the execuptable, type in a terminal:
