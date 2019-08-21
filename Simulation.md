@@ -47,7 +47,7 @@ When the program opens, click on the simulation tab. Now you should have this on
 ![Matching Screenshot](https://github.com/dsoldevila/QMPrimers/blob/master/Misc/screenshot_sim.png)
   * The **template** entry is used to load the template file containing the matching results of the matching. The last matching template is automatically loaded, in that case "TEMPLATE FROM LAST MATCHING" will be writen in the template entry. See [Template File](#template-file) section for more info.
  * The **Output** entry (the second entry) is used to specify the path and name of the output file**s**. The program outputs 2 files: simout.csv, containing raw data and a text file simou.txt, containing basic statistics. For more info, see [Output Data](#output-data)
- * The **sample size** sets the number of random sequences to select at each step of the simulation.
+ * **S** sets the number of random sequences to select at each step of the simulation.
  * The **Beta** parameter: The greater it is this constant the more expensive the mismatches will be on the amplification.
  * The **k** parameter is used to calculate the geometric proportion of each species. The greater the more unbalanced the proportions will be. Ranges from 0 to 1.
  * The **N** parameter sets the number of steps of the simulation.
