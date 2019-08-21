@@ -123,11 +123,12 @@ This csv table contains all the matches that has found during the matching. The 
 * **primerF**: Identifier of the forward primer.
 * **primerR**: Identifier of the reverse primer.
 * **mism<F/R><Nn/T>**: Number of mismatches on the Forward/Reverse primer.
-* **amplicon**: Distance between the forward and the reverse primer.
+* **ampliconLen**: Distance between the forward and the reverse primer.
 * **<F/N>_pos**: Position of the Forward/Reverse primer on the genome.
 * **mism<F/R><Nn/T>_loc**: Location of the mismatches on the Forward/Reverse primer. **On the forward goes right to left. On both starts at 1.**
 * **mism<F/R><Nn/T>_type**: Nucleotides that produced each mismatch. 
-* **mism<F/R><Nn/T>_base**: Base of the nucleotides that produced each mismatch. This can be Purine-Purine, Purine-Pyrimidine, Pyrimidine-Purine, Pyrimidine-Pyrimidine or Indeterminate, following [this criteria](#base-type-criteria):
+* **mism<F/R><Nn/T>_base**: Base of the nucleotides that produced each mismatch. This can be Purine-Purine, Purine-Pyrimidine, Pyrimidine-Purine, Pyrimidine-Pyrimidine or Indeterminate, following [this criteria](#base-type-criteria)
+* **amplicon**: Genome sequence between the forward and the reverse primer.
 
 **To explain the nomenclature** a little bit: **mism<F/R><Nn/T>_base** means that in the template can be found:
 * **mismFT_base** and **mismRT_base** for the forward and reverse primer respectively, when saving a "normal template"
